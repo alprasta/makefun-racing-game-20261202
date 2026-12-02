@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Crimson Coast Grand Prix</title>
+<!--
+  Crimson Coast GP — an original top-down 2D racing game.
+  Files, one job each: track.js (the circuit), cars.js (physics + AI),
+  audio.js (generated WebAudio sound), game.js (race, HUD, menus).
+  No network requests: everything is inline or loaded from this folder.
+  Play: arrows / WASD to drive, Space to handbrake-drift, Enter to start.
+  Screenshots: ?shot=title | race | battle | finish stages each view.
+-->
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background: #10151c;
+    overflow: hidden;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+  #game {
+    display: block;
+    background: #4a8a3e;
+    box-shadow: 0 0 40px rgba(0, 0, 0, 0.6);
+    cursor: default;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720"></canvas>
+<script src="track.js"></script>
+<script src="cars.js"></script>
+<script src="audio.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
