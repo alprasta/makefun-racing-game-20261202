@@ -1,12 +1,16 @@
 # Crimson Coast Grand Prix
 
-[![best-racing-game-20261202-2000](https://img.shields.io/badge/best--racing--game--20261202--2000-entry-blue)](https://make.fun)
+[![make.fun · best-racing-game-20261202-2000](https://make.fun/badge/best-racing-game-20261202-2000.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![rank](https://make.fun/badge/best-racing-game-20261202-2000/alprasta/makefun-racing-game-20261202/rank.svg)](https://make.fun/bounty/best-racing-game-20261202-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
+[![reward](https://make.fun/badge/best-racing-game-20261202-2000/alprasta/makefun-racing-game-20261202/reward.svg)](https://make.fun/bounty/best-racing-game-20261202-2000?utm_source=github&utm_medium=readme&utm_campaign=best-racing-game-20261202-2000)
 [![license: MIT](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 A complete top-down 2D racing game that runs offline in a desktop browser
 from its own files — no network requests, no external assets. Race 7 AI
 rivals around a coastal cliff circuit: a long straight beside the sea, a
 hairpin, S-curves and a last corner that decides the race.
+
+Built for [make.fun's racing game bounty](https://make.fun/bounty/best-racing-game-20261202-2000) — $100 in USDC.
 
 ## The race
 
